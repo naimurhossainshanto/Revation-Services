@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-basic: "Basic", sans-serif;
+  --font-bungee: "Bungee Tint", cursive;
+  --font-greatvibes: "Great Vibes", cursive;
+  --font-lato: "Lato", sans-serif;
+  --font-lobster: "Lobster", cursive;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-play: "Play", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-quicksand: "Quicksand", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+  --font-stylescript: "Style Script", cursive;
+}
+
+.navlink-group {
+  position: relative;
+}
+
+.navlink-group::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffff;
+  transition: width 0.5s ease, right 0.3s ease;
+}
+
+.navlink-group:hover::after {
+  width: 100%;
+  right: 0;
+}
+
+  @keyframes zoom {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1.2); }
+  }
+
+  .animate-zoom {
+    animation: zoom 8s ease-in-out infinite;
+  }
+/* From Uiverse.io by BHARGAVPATEL1244 */ 
+button {
+  position: relative;
+  overflow: hidden;
+  background: yellow;
+  color: black;
+  border-radius: 500px;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+button span {
+  position: relative;
+  z-index: 10; /* text always on top */
+  transition: color 0.4s;
+}
+
+button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -10%;
+  width: 120%;
+  height: 100%;
+  background: green;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+  z-index: 0; /* behind text */
+}
+
+button:hover::before {
+  transform: translateX(100%);
+}
+
+/* index.css or global.css এ দাও */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE এবং Edge */
+  scrollbar-width: none;     /* Firefox */
+}

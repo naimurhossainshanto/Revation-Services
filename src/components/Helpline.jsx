@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const HelplineChat = () => {
+const Helpline= () => {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
@@ -91,4 +91,4 @@ const HelplineChat = () => {
   );
 };
 
-export default HelplineChat;
+export default Helpline;

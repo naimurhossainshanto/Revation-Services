@@ -53,7 +53,7 @@ const Helpline= () => {
           </div>
 
           {/* Messages */}
-          <div className="flex-1 p-3 overflow-y-auto h-64 space-y-2">
+          <div className=" p-3 overflow-y-auto h-44 space-y-2">
             {messages.map((msg, i) => (
               <div
                 key={i}

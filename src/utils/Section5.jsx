@@ -3,7 +3,7 @@ import React from 'react'
 const Section5 = () => {
   return (
  <div className='h-auto'>
-<div className="w-screen md:h-72 h-[100] relative my-20">
+<div className="w-screen md:h-72 h-[56vh] relative my-20">
   {/* background ঘুরানো div */}
   <div className="absolute inset-0 bg-cover bg-center bg-[url('/images/divs-bg.jpg')] -rotate-3  filter grayscale"></div>
   <div className='absolute inset-0 bg-white/60 -rotate-3'></div>
